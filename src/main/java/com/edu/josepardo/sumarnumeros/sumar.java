@@ -111,8 +111,14 @@ public class sumar extends javax.swing.JFrame {
             double n1 = Double.parseDouble(texto1.getText());
             double n2 = Double.parseDouble(texto2.getText());
             double suma = n1 + n2;
+            String  valor = Double.toString(suma);
             //Resultados
-            JOptionPane.showMessageDialog(null, "El resultado es: " + suma);
+            if (valor.endsWith(".0")){
+            JOptionPane.showMessageDialog(null, "El resultado es: " + Math.round(suma));
+            }
+            else{
+                JOptionPane.showMessageDialog(null, "El resultado es: " + suma);
+            }
         }
         catch(Exception e){
             JOptionPane.showMessageDialog(null, "Error: " + e);
