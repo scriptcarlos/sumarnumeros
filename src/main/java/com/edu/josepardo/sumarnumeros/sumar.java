@@ -1,5 +1,7 @@
 package com.edu.josepardo.sumarnumeros;
 
+import javax.swing.JOptionPane;
+
 public class sumar extends javax.swing.JFrame {
 
     /**
@@ -105,7 +107,16 @@ public class sumar extends javax.swing.JFrame {
     }//GEN-LAST:event_btnSalirActionPerformed
 
     private void btnCalcActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnCalcActionPerformed
-        
+        try {
+            double n1 = Double.parseDouble(texto1.getText());
+            double n2 = Double.parseDouble(texto2.getText());
+            double suma = n1 + n2;
+            //Resultados
+            JOptionPane.showMessageDialog(null, "El resultado es: " + suma);
+        }
+        catch(Exception e){
+            JOptionPane.showMessageDialog(null, "Error: " + e);
+        }
     }//GEN-LAST:event_btnCalcActionPerformed
 
     /**
